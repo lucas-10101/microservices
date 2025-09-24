@@ -1,0 +1,3 @@
+[submodule "aws-serverless-golang-mail-service"]
+	path = aws-serverless-golang-mail-service
+	url = https://github.com/lucas-10101/aws-serverless-golang-mail-service
